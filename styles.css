@@ -1,0 +1,179 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+button {
+    background: none;
+    border: none;
+    cursor: pointer;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+/* testing purpose */
+/* div, header, footer {
+    border: 1px solid black;
+} */
+
+.container {
+    min-height: 100vh;
+    display: grid;
+    grid-template-rows: auto minmax(0, 1fr) auto;
+    grid-template-columns: 1fr;
+    padding: 0 16px;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 0;
+    position: sticky;
+    top: 0;
+    background: white;
+}
+
+.nav-items {
+    display: none;
+}
+
+.menu-icon {
+    display: block;
+    padding: 4px;
+}
+
+.main {
+    min-width: 0;
+    margin-top: 16px;
+}
+
+.categories {
+    display: flex;
+    gap: 8px;
+    align-items: center;
+    overflow-x: auto;
+    overflow-y: hidden;
+}
+
+.category {
+    flex: 0 0 auto;
+    padding: 4px 8px;
+}
+
+.projects {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    margin-top: 16px;
+}
+
+.project {
+    padding: 4px;
+    flex: 0 0 auto;
+    height: 150px;
+    display: grid;
+    grid-template-columns: 1fr 2fr;
+    grid-template-rows: 1fr;
+    min-width: 0;
+    gap: 8px;
+}
+
+.project-img {
+    overflow: hidden;
+    border-radius: 8px;
+}
+
+.project-img img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.project-info {
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+    min-width: 0;
+}
+
+.project-info h3{
+    font-size: medium;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
+}
+
+.project-info p {
+    font-size: small;
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    line-clamp: 3;
+    -webkit-line-clamp: 3;
+    overflow: hidden;
+}
+
+footer {
+    margin-top: 16px;
+}
+
+footer p {
+    text-align: center;
+    padding: 16px 0;
+    font-size: small;
+}
+
+@media (min-width: 768px) {
+    .body {
+        padding: 0 40px;
+    }
+
+    header {
+        padding: 40px 0;
+    }
+
+    .menu-icon {
+        display: none;
+    }
+
+    .nav-items {
+        display: flex;
+        gap: 32px;
+    }
+
+    .categories {
+        gap: 16px;
+    }
+    
+    .projects {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        grid-template-rows: auto;
+        gap: 16px;
+    }
+
+    .project {
+        height: 280px;
+        padding: 16px;
+        grid-template-columns: 3fr 4fr;
+        grid-template-rows: 1fr;
+    }
+
+    .project-info h3 {
+        font-size: large;
+    }
+
+    .project-info p {
+        font-size: medium;
+        line-clamp: 5;
+        -webkit-line-clamp: 5;
+    }
+}

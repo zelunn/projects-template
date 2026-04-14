@@ -1,0 +1,1 @@
+This project is a practice on pure html and css to create a projects showcase template.
